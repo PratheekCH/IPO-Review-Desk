@@ -1,0 +1,33 @@
+IPO REVIEW DESK
+AUreka UC2  /  Cheedalla Pavan  /  Solo
+
+Open IPO-Review-Desk.html in Chrome or Edge after extracting the whole ZIP. Keep Filings next to the HTML so the links open the original pages. The reference case, review workflow and downloads work offline. The sample files named Tonbo are drafts with all candidates pending review.
+
+A two-minute demonstration
+
+1. Start on Overview. Five public documents contain 583 pages. The upper price of ₹700 implies a market capitalisation of ₹4,009.747 crore.
+2. Open Review fields and inspect Upper price. Open the filing, select the matching evidence, enter your name and explain the choice. Verify only after reviewing the evidence.
+3. Under Calculations compare basic and diluted P/E. The same price gives 76.17× and 78.83× because FY2026 earnings per share differ. Scroll to the 43 anchor rows. Their sum matches the filing. The five largest rows represent 31.69% before grouping related funds.
+4. Open Policy and Exceptions. Missing bank inputs leave policy decisions open. A failed preview is flagged even when there is no approved clause.
+5. Open Note & exports. Download the workbook, note, exceptions and audit. Use Print / save PDF for a PDF. Review the draft pack and record comments. History shows corrections and reasons. Save case to resume later. Reloading the page starts the public example again.
+
+Optional conflict demonstration
+
+Save your case first. Under Sources, add Practice-conflict.txt as an Official filing for this simulation only. Use Fictional exercise as owner and Practice v1 as version. The document is invented and deliberately disagrees on shares. Review fields now shows a dispute and the market cap is withheld. Inspect the two values, choose the authentic price-band page and record the reason. Reload Tonbo after the exercise. Never submit the fictional record as evidence.
+
+New PDFs and optional local AI
+
+On Windows use Open-Review-Desk.bat. It starts a temporary local server. For a computer without the bundled runtime install Python and run python -m pip install pypdfium2 Pillow. The server binds only to this computer. Close the terminal when finished. Text files can also be added offline.
+
+Sparse pages trigger an OCR attempt through installed Tesseract or Windows OCR. Language packs, PowerShell settings and scan quality affect availability. Check flagged pages in the original. Force OCR handles mixed pages. OCR was not validated on AU's scanned policy.
+
+Optional AI drafting requires a running local Ollama service on port 11434 and an installed model. Enter its name under Note & exports. Only verified public fields are included in the prompt. Check every claim and bracketed reference. A reviewer must explicitly include the paragraph. Later evidence or policy edits remove it. The model is not bundled. The normal note uses a fixed template.
+
+Scope
+
+The bundled examples were generated from the public case before human review. PDF page numbers count from the first PDF page. The default 24-hour snapshot window is an editable demo assumption. File ingestion time is separate from retrieval time. Historical documents without known retrieval times say unavailable. Use approved, timestamped snapshots for changing market data.
+
+Save case includes the extracted page text. Reattach uploaded PDFs after reopening if you need links to originals. File classifications and reviewer names are local labels. There is no authenticated access control or secure approval service. Use public or redacted demonstration material.
+
+Read UC2-status.txt for coverage and limitations. AUreka-submission.txt contains the suggested portal text.
+

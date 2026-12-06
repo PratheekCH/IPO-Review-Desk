@@ -1,0 +1,23 @@
+Title
+IPO Review Desk — Source-linked IPO working and committee notes
+
+Theme
+UC2 — AI-Powered IPO Note and Investment Working Automation
+
+Participant
+Cheedalla Pavan | Solo
+
+Description
+AU Bank’s Debt Capital Markets analysts need to explain where a figure came from, how it was calculated and why it was accepted. IPO Review Desk brings those steps into one review screen.
+
+The Tonbo Imaging India example combines five public filings spanning 583 PDF pages. The prototype identifies offer terms, annual figures and anchor allocations, and includes four manually prepared summaries. Each candidate starts pending review. If filings disagree, dependent calculations wait until the analyst selects evidence and records a reason. An optional local language model can draft commentary from verified public fields.
+
+At the ₹700 upper price, basic and diluted earnings give different P/E multiples of 76.17× and 78.83×. The desk shows both bases. It also reconciles 43 anchor rows to 3,648,013 shares and reports the concentration of the five largest rows.
+
+Reviewers can adjust policy assumptions, inspect exceptions and export an Excel working, a Word or printable PDF note, an exception report and a revision history. The investment committee retains the decision.
+
+A pilot would compare extraction, calculations, citations, note coverage and preparation time against independently reviewed cases. Approved policy clauses, internal exposures and bank templates are needed for formal validation.
+
+Presentation
+Use the seven-slide IPO Review Desk presentation. Export as PowerPoint from the presentation menu if a file is preferred.
+

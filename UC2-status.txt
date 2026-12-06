@@ -1,0 +1,39 @@
+UC2 implementation status  /  5 December 2026
+
+This update supersedes the earlier prototype audit for IPO-Review-Desk.html. The five mandatory tasks have demonstration paths. Formal acceptance remains open.
+
+1. Intake
+Five public PDFs are bundled with page text and file hashes. The optional local reader accepts new PDFs. The register records IDs, type, date, owner, classification, ingestion and retrieval times. Scans have optional OCR and review flags. No bank template importer or universal table parser is provided.
+
+2. Evidence
+The Tonbo example populates 50 fields. Four are curated summaries. The other 46 use layout-specific rules, including annual data and exchange terms. All start pending review. The rule scores of 85 for standard matches, 78 for financial rows and 45 for OCR are heuristics. Curated summaries have no score. Repeated matching values can have multiple sources. Full coverage on unrelated Mainboard and SME layouts remains unmeasured.
+
+3. Validation
+Conflicting parsed values are withheld. Reviewers choose evidence and supply reasons. The exception report covers missing and disputed fields, stale or undated snapshots, weak matches, unsupported calculations and potential policy breaches. Matching is limited to recognized fields. The same issuer and comparable reporting period must be confirmed by the reviewer. Prior notes are excluded from extraction.
+
+4. Calculations and policy
+The desk calculates margins, growth, leverage, return on average net worth, multiples, allocation, concentration by filing row and exposure headroom. Reported ROE and ROCE remain separate from calculated returns. Holding must be below its ceiling. Group boundary defaults to unresolved. Stop-loss needs an acquisition price and dated snapshot. Review status depends on verified inputs and entered clauses. No bank policy authentication, rating license or live exposure connection is supplied. The workbook recalculates metric formulas. Its policy and exception tabs capture the exported revision.
+
+5. Outputs
+Nine Excel sheets, a Word draft, printable PDF, HTML exceptions and JSON audit use the current case. The note covers the requested headings and leaves recommendation wording to the analyst. Title and segment can be edited. Arbitrary bank Word and Excel layouts and section-specific approvals are outstanding. Optional local AI prose requires a separate model. The bundled note is deterministic.
+
+6. Additional reviewer workflow
+Corrections retain original evidence and record a reason, person, timestamp and revision. Further edits reopen review. Case JSON supports reopening. Local history is editable outside the app. Identity, confidentiality enforcement, automatic masking and independent authorization remain outside this prototype.
+
+Evidence and targets
+The browser produced all four output types. The public case has 583 pages. Its 43 allocation rows sum to 3,648,013 shares. These checks do not establish the challenge targets of 95% extraction accuracy, 100% numerical accuracy and traceability, full policy coverage, 90% note coverage or 60% time savings. The OCR and optional model paths have not been validated end to end. Formal evaluation needs labelled examples, independently calculated results, timed analyst comparisons and the approved bank materials.
+
+Source locations
+Prospectus.pdf
+https://nsearchives.nseindia.com/content/ipo/RHP_TONBO.zip
+Price band.pdf
+https://live.jmfl.com/od/UploadedFiles/1ACACE31-A0DB-415D-B763-B1A5992D36D6.pdf
+Financial summary.pdf
+https://www.sebi.gov.in/sebi_data/commondocs/oct-2026/Tonbo%20Imaging%20India%20Limited-Abridged%20Prospectus_p.pdf
+Anchor letter.pdf
+https://nsearchives.nseindia.com/content/ipo/ANCHOR_TONBO.zip
+Post-anchor terms.pdf
+https://nsearchives.nseindia.com/content/ipo/POSTANCHOR_PARAMETERS_TONBO.zip
+
+The exact scanned newspaper copies, licensed rating rationale, private policy, exposure summary, detailed field dictionary and approved output templates were unavailable. The public price-band filing serves as the example. No post-listing market results enter the reference case.
+

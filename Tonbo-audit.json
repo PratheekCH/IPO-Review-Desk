@@ -1,0 +1,3024 @@
+{
+  "generated": "2026-12-05T07:11:32.496Z",
+  "version": 5,
+  "review": null,
+  "fields": [
+    [
+      "issuer",
+      "Issuer",
+      "Tonbo Imaging India Limited",
+      "",
+      "Offer",
+      "Post-anchor terms.pdf · PDF p. 1",
+      85,
+      "Pending",
+      "Pattern match",
+      "Company Name Tonbo Imaging India Limited Issue size",
+      "Critical"
+    ],
+    [
+      "board",
+      "Listing segment",
+      "Mainboard",
+      "",
+      "Offer",
+      "Post-anchor terms.pdf · PDF p. 1",
+      85,
+      "Pending",
+      "Pattern match",
+      "(Mainboard) IPO",
+      "Critical"
+    ],
+    [
+      "floor",
+      "Floor price",
+      665,
+      "₹/share",
+      "Offer",
+      "Price band.pdf · PDF p. 1",
+      85,
+      "Pending",
+      "Pattern match",
+      "PRICE BAND: `665.00 TO `700.00",
+      "Critical"
+    ],
+    [
+      "price",
+      "Upper price",
+      700,
+      "₹/share",
+      "Offer",
+      "Price band.pdf · PDF p. 1",
+      85,
+      "Pending",
+      "Pattern match",
+      "PRICE BAND: `665.00 TO `700.00",
+      "Critical"
+    ],
+    [
+      "shares",
+      "Post-offer shares",
+      57282100,
+      "shares",
+      "Offer",
+      "Price band.pdf · PDF p. 1",
+      85,
+      "Pending",
+      "Pattern match",
+      "Post-Offer market capitalization of the Company 57,282,100",
+      "Critical"
+    ],
+    [
+      "offered",
+      "Shares offered",
+      12174046,
+      "shares",
+      "Offer",
+      "Prospectus.pdf · PDF p. 139",
+      85,
+      "Pending",
+      "Pattern match",
+      "Offer for Sale of up to 12,174,046 Equity Shares",
+      "Critical"
+    ],
+    [
+      "lot",
+      "Bid lot",
+      21,
+      "shares",
+      "Offer",
+      "Price band.pdf · PDF p. 1",
+      85,
+      "Pending",
+      "Pattern match",
+      "BIDS CAN BE MADE FOR A MINIMUM OF 21 EQUITY SHARES",
+      "Critical"
+    ],
+    [
+      "face",
+      "Face value",
+      2,
+      "₹/share",
+      "Offer",
+      "Post-anchor terms.pdf · PDF p. 1",
+      85,
+      "Pending",
+      "Pattern match",
+      "Face Value Rs. 2 per Equity Share",
+      "Other"
+    ],
+    [
+      "opens",
+      "Bidding opens",
+      "THURSDAY, OCTOBER 15, 2026",
+      "",
+      "Offer",
+      "Price band.pdf · PDF p. 1",
+      85,
+      "Pending",
+      "Pattern match",
+      "BID/OFFER OPENS ON : THURSDAY, OCTOBER 15, 2026",
+      "Critical"
+    ],
+    [
+      "closes",
+      "Bidding closes",
+      "MONDAY, OCTOBER 19, 2026",
+      "",
+      "Offer",
+      "Price band.pdf · PDF p. 1",
+      85,
+      "Pending",
+      "Pattern match",
+      "BID/OFFER CLOSES ON : MONDAY, OCTOBER 19, 2026",
+      "Critical"
+    ],
+    [
+      "objects",
+      "Offer structure and proceeds",
+      "The listing is an offer for sale. Selling shareholders receive the proceeds.",
+      "",
+      "Offer",
+      "Prospectus.pdf · PDF p. 139",
+      "",
+      "Pending",
+      "Curated filing summary",
+      "134 OBJECTS OF THE OFFER The objects of the Offer are to achieve the benefits of listing the Equity Shares of face value of ₹2 each on the Stock Exchanges and for the Offer for Sale of up to 12,174,046 Equity Shares of face value of ₹2 each aggregating to ₹[●] … by the Selling Shareholders Our Company will not receive any proceeds from the Offer (the “Offer Proceeds”) and the Offer Proceeds will be received by the Selling Shareholders, in propor",
+      "Critical"
+    ],
+    [
+      "profile",
+      "Company and industry",
+      "Tonbo Imaging India operates in the defence electronics industry and depends on government procurement cycles.",
+      "",
+      "Offer",
+      "Prospectus.pdf · PDF p. 27",
+      "",
+      "Pending",
+      "Curated filing summary",
+      "22 Internal Risk Factors 1. Our business is cyclical in nature on account of it being geopolitically driven and subject to government budget cycles. Further, tender-based procurement cycle results in poor revenue visibility, which may have an adverse impact on our business, financial stability, results of operations, investor confidence, and the ability to secure financing for growth or innovation. Our Company operates in the defence electronics sector, which is exposed to the complexities of government p",
+      "Critical"
+    ],
+    [
+      "strength",
+      "Strengths",
+      "The issuer identifies its in-house research and asset-light business model as strengths.",
+      "",
+      "Offer",
+      "Financial summary.pdf · PDF p. 5",
+      "",
+      "Pending",
+      "Curated filing summary",
+      "5 2. Driving innovation in defence electronics through in-house R&D with an asset light business model. 3. Among the few defence electronics OEMs with a wide acceptability across the globe. 4. Diversified defence product portfolio with deployability across all domains.",
+      "Other"
+    ],
+    [
+      "risk",
+      "Risk disclosure",
+      "Government budget cycles and tender timing can make revenue difficult to forecast.",
+      "",
+      "Offer",
+      "Prospectus.pdf · PDF p. 27",
+      "",
+      "Pending",
+      "Curated filing summary",
+      "22 Internal Risk Factors 1. Our business is cyclical in nature on account of it being geopolitically driven and subject to government budget cycles. Further, tender-based procurement cycle results in poor revenue visibility, which may have an adverse impact on our business, financial stability, results of operations, investor confidence, and the ability to secure financing for growth or",
+      "Critical"
+    ],
+    [
+      "peer",
+      "Peer average P/E",
+      81.62,
+      "×",
+      "Offer",
+      "Price band.pdf · PDF p. 1",
+      85,
+      "Pending",
+      "Pattern match",
+      "AVERAGE INDUSTRY PEER GROUP P/E RATIO OF 81.62 TIMES",
+      "Other"
+    ],
+    [
+      "year1",
+      "Fiscal year · year 1",
+      2024,
+      "year",
+      "FY 2024",
+      "Financial summary.pdf · PDF p. 7",
+      85,
+      "Pending",
+      "Pattern match",
+      "for the Fiscal 2026 / for the Fiscal 2025 / for the Fiscal 2024",
+      "Critical"
+    ],
+    [
+      "rev1",
+      "Revenue · year 1",
+      4281.89,
+      "₹ million",
+      "FY 2024",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Revenue from operations 360.08 3,626.48 4,690.80 4,281.89",
+      "Critical"
+    ],
+    [
+      "pat1",
+      "Restated profit · year 1",
+      685.43,
+      "₹ million",
+      "FY 2024",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Restated profit for the year (177.37) 508.80 727.57 685.43",
+      "Critical"
+    ],
+    [
+      "ebitda1",
+      "EBITDA · year 1",
+      1123.24,
+      "₹ million",
+      "FY 2024",
+      "Financial summary.pdf · PDF p. 8",
+      78,
+      "Pending",
+      "Pattern match",
+      "EBITDA(5) ₹ million (130.37) 1,046.18 1,390.64 1,123.24",
+      "Critical"
+    ],
+    [
+      "equity1",
+      "Net worth · year 1",
+      2301.3,
+      "₹ million",
+      "FY 2024",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Net Worth(3) 5,385.37 5,531.59 4,901.38 2,301.30",
+      "Critical"
+    ],
+    [
+      "debt1",
+      "Borrowings · year 1",
+      810.86,
+      "₹ million",
+      "FY 2024",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Total borrowings(5) 1,297.16 1,160.64 781.35 810.86",
+      "Critical"
+    ],
+    [
+      "eps1",
+      "Basic EPS · year 1",
+      62.61,
+      "₹/share",
+      "FY 2024",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Basic(in ₹) (1) (3.20) 9.19 13.38 62.61",
+      "Critical"
+    ],
+    [
+      "dil1",
+      "Diluted EPS · year 1",
+      13.63,
+      "₹/share",
+      "FY 2024",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Diluted(in ₹)(2) (3.20) 8.88 12.70 13.63",
+      "Critical"
+    ],
+    [
+      "nav1",
+      "NAV · year 1",
+      45.77,
+      "₹/share",
+      "FY 2024",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Net Asset Value Per Equity Share(4) 94.01 96.57 85.57 45.77",
+      "Critical"
+    ],
+    [
+      "roe1",
+      "Reported ROE · year 1",
+      52.72,
+      "%",
+      "FY 2024",
+      "Financial summary.pdf · PDF p. 8",
+      78,
+      "Pending",
+      "Pattern match",
+      "ROE %(10) % (3.25%)* 9.75 20.20 52.72",
+      "Other"
+    ],
+    [
+      "roce1",
+      "Reported ROCE · year 1",
+      67.76,
+      "%",
+      "FY 2024",
+      "Financial summary.pdf · PDF p. 8",
+      78,
+      "Pending",
+      "Pattern match",
+      "ROCE %(9) % (4.31%)* 14.54 27.41 67.76",
+      "Other"
+    ],
+    [
+      "year2",
+      "Fiscal year · year 2",
+      2025,
+      "year",
+      "FY 2025",
+      "Financial summary.pdf · PDF p. 7",
+      85,
+      "Pending",
+      "Pattern match",
+      "for the Fiscal 2026 / for the Fiscal 2025 / for the Fiscal 2024",
+      "Critical"
+    ],
+    [
+      "rev2",
+      "Revenue · year 2",
+      4690.8,
+      "₹ million",
+      "FY 2025",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Revenue from operations 360.08 3,626.48 4,690.80 4,281.89",
+      "Critical"
+    ],
+    [
+      "pat2",
+      "Restated profit · year 2",
+      727.57,
+      "₹ million",
+      "FY 2025",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Restated profit for the year (177.37) 508.80 727.57 685.43",
+      "Critical"
+    ],
+    [
+      "ebitda2",
+      "EBITDA · year 2",
+      1390.64,
+      "₹ million",
+      "FY 2025",
+      "Financial summary.pdf · PDF p. 8",
+      78,
+      "Pending",
+      "Pattern match",
+      "EBITDA(5) ₹ million (130.37) 1,046.18 1,390.64 1,123.24",
+      "Critical"
+    ],
+    [
+      "equity2",
+      "Net worth · year 2",
+      4901.38,
+      "₹ million",
+      "FY 2025",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Net Worth(3) 5,385.37 5,531.59 4,901.38 2,301.30",
+      "Critical"
+    ],
+    [
+      "debt2",
+      "Borrowings · year 2",
+      781.35,
+      "₹ million",
+      "FY 2025",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Total borrowings(5) 1,297.16 1,160.64 781.35 810.86",
+      "Critical"
+    ],
+    [
+      "eps2",
+      "Basic EPS · year 2",
+      13.38,
+      "₹/share",
+      "FY 2025",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Basic(in ₹) (1) (3.20) 9.19 13.38 62.61",
+      "Critical"
+    ],
+    [
+      "dil2",
+      "Diluted EPS · year 2",
+      12.7,
+      "₹/share",
+      "FY 2025",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Diluted(in ₹)(2) (3.20) 8.88 12.70 13.63",
+      "Critical"
+    ],
+    [
+      "nav2",
+      "NAV · year 2",
+      85.57,
+      "₹/share",
+      "FY 2025",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Net Asset Value Per Equity Share(4) 94.01 96.57 85.57 45.77",
+      "Critical"
+    ],
+    [
+      "roe2",
+      "Reported ROE · year 2",
+      20.2,
+      "%",
+      "FY 2025",
+      "Financial summary.pdf · PDF p. 8",
+      78,
+      "Pending",
+      "Pattern match",
+      "ROE %(10) % (3.25%)* 9.75 20.20 52.72",
+      "Other"
+    ],
+    [
+      "roce2",
+      "Reported ROCE · year 2",
+      27.41,
+      "%",
+      "FY 2025",
+      "Financial summary.pdf · PDF p. 8",
+      78,
+      "Pending",
+      "Pattern match",
+      "ROCE %(9) % (4.31%)* 14.54 27.41 67.76",
+      "Other"
+    ],
+    [
+      "year3",
+      "Fiscal year · year 3",
+      2026,
+      "year",
+      "FY 2026",
+      "Financial summary.pdf · PDF p. 7",
+      85,
+      "Pending",
+      "Pattern match",
+      "for the Fiscal 2026 / for the Fiscal 2025 / for the Fiscal 2024",
+      "Critical"
+    ],
+    [
+      "rev3",
+      "Revenue · year 3",
+      3626.48,
+      "₹ million",
+      "FY 2026",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Revenue from operations 360.08 3,626.48 4,690.80 4,281.89",
+      "Critical"
+    ],
+    [
+      "pat3",
+      "Restated profit · year 3",
+      508.8,
+      "₹ million",
+      "FY 2026",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Restated profit for the year (177.37) 508.80 727.57 685.43",
+      "Critical"
+    ],
+    [
+      "ebitda3",
+      "EBITDA · year 3",
+      1046.18,
+      "₹ million",
+      "FY 2026",
+      "Financial summary.pdf · PDF p. 8",
+      78,
+      "Pending",
+      "Pattern match",
+      "EBITDA(5) ₹ million (130.37) 1,046.18 1,390.64 1,123.24",
+      "Critical"
+    ],
+    [
+      "equity3",
+      "Net worth · year 3",
+      5531.59,
+      "₹ million",
+      "FY 2026",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Net Worth(3) 5,385.37 5,531.59 4,901.38 2,301.30",
+      "Critical"
+    ],
+    [
+      "debt3",
+      "Borrowings · year 3",
+      1160.64,
+      "₹ million",
+      "FY 2026",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Total borrowings(5) 1,297.16 1,160.64 781.35 810.86",
+      "Critical"
+    ],
+    [
+      "eps3",
+      "Basic EPS · year 3",
+      9.19,
+      "₹/share",
+      "FY 2026",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Basic(in ₹) (1) (3.20) 9.19 13.38 62.61",
+      "Critical"
+    ],
+    [
+      "dil3",
+      "Diluted EPS · year 3",
+      8.88,
+      "₹/share",
+      "FY 2026",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Diluted(in ₹)(2) (3.20) 8.88 12.70 13.63",
+      "Critical"
+    ],
+    [
+      "nav3",
+      "NAV · year 3",
+      96.57,
+      "₹/share",
+      "FY 2026",
+      "Financial summary.pdf · PDF p. 7",
+      78,
+      "Pending",
+      "Pattern match",
+      "Net Asset Value Per Equity Share(4) 94.01 96.57 85.57 45.77",
+      "Critical"
+    ],
+    [
+      "roe3",
+      "Reported ROE · year 3",
+      9.75,
+      "%",
+      "FY 2026",
+      "Financial summary.pdf · PDF p. 8",
+      78,
+      "Pending",
+      "Pattern match",
+      "ROE %(10) % (3.25%)* 9.75 20.20 52.72",
+      "Other"
+    ],
+    [
+      "roce3",
+      "Reported ROCE · year 3",
+      14.54,
+      "%",
+      "FY 2026",
+      "Financial summary.pdf · PDF p. 8",
+      78,
+      "Pending",
+      "Pattern match",
+      "ROCE %(9) % (4.31%)* 14.54 27.41 67.76",
+      "Other"
+    ],
+    [
+      "anchor",
+      "Anchor allocation",
+      3648013,
+      "shares",
+      "Offer",
+      "Anchor letter.pdf · PDF p. 1",
+      85,
+      "Pending",
+      "Pattern match",
+      "allocation of 36,48,013 Equity Shares in aggregate, to Anchor Investors at the Anchor Investor Allocation Price of ₹700.00",
+      "Critical"
+    ],
+    [
+      "ap",
+      "Allocation price",
+      700,
+      "₹/share",
+      "Offer",
+      "Anchor letter.pdf · PDF p. 1",
+      85,
+      "Pending",
+      "Pattern match",
+      "allocation of 36,48,013 Equity Shares in aggregate, to Anchor Investors at the Anchor Investor Allocation Price of ₹700.00",
+      "Critical"
+    ],
+    [
+      "rating",
+      "Long-term rating",
+      null,
+      "",
+      "As of unknown",
+      "No citation",
+      "",
+      "Missing",
+      "",
+      "",
+      "Critical"
+    ],
+    [
+      "outlook",
+      "Outlook",
+      null,
+      "",
+      "As of unknown",
+      "No citation",
+      "",
+      "Missing",
+      "",
+      "",
+      "Critical"
+    ],
+    [
+      "float",
+      "Free float",
+      null,
+      "%",
+      "As of unknown",
+      "No citation",
+      "",
+      "Missing",
+      "",
+      "",
+      "Critical"
+    ],
+    [
+      "held",
+      "Projected total bank shares",
+      null,
+      "shares",
+      "As of unknown",
+      "No citation",
+      "",
+      "Missing",
+      "",
+      "",
+      "Critical"
+    ],
+    [
+      "group",
+      "Industry or group allotment after proposal",
+      null,
+      "₹ crore",
+      "As of unknown",
+      "No citation",
+      "",
+      "Missing",
+      "",
+      "",
+      "Critical"
+    ],
+    [
+      "buy",
+      "Acquisition price",
+      null,
+      "₹/share",
+      "As of unknown",
+      "No citation",
+      "",
+      "Missing",
+      "",
+      "",
+      "Critical"
+    ],
+    [
+      "spot",
+      "Market price",
+      null,
+      "₹/share",
+      "As of unknown",
+      "No citation",
+      "",
+      "Missing",
+      "",
+      "",
+      "Critical"
+    ],
+    [
+      "proposal",
+      "Proposed investment",
+      null,
+      "₹ crore",
+      "As of unknown",
+      "No citation",
+      "",
+      "Missing",
+      "",
+      "",
+      "Critical"
+    ],
+    [
+      "IssuerLimit",
+      "Issuer limit",
+      null,
+      "₹ crore",
+      "As of unknown",
+      "No citation",
+      "",
+      "Missing",
+      "",
+      "",
+      "Critical"
+    ],
+    [
+      "IssuerUsed",
+      "Issuer used",
+      null,
+      "₹ crore",
+      "As of unknown",
+      "No citation",
+      "",
+      "Missing",
+      "",
+      "",
+      "Critical"
+    ],
+    [
+      "InstrumentLimit",
+      "Instrument limit",
+      null,
+      "₹ crore",
+      "As of unknown",
+      "No citation",
+      "",
+      "Missing",
+      "",
+      "",
+      "Critical"
+    ],
+    [
+      "InstrumentUsed",
+      "Instrument used",
+      null,
+      "₹ crore",
+      "As of unknown",
+      "No citation",
+      "",
+      "Missing",
+      "",
+      "",
+      "Critical"
+    ],
+    [
+      "AnnualLimit",
+      "Annual limit",
+      null,
+      "₹ crore",
+      "As of unknown",
+      "No citation",
+      "",
+      "Missing",
+      "",
+      "",
+      "Critical"
+    ],
+    [
+      "AnnualUsed",
+      "Annual used",
+      null,
+      "₹ crore",
+      "As of unknown",
+      "No citation",
+      "",
+      "Missing",
+      "",
+      "",
+      "Critical"
+    ],
+    [
+      "ExposureLimit",
+      "Exposure limit",
+      null,
+      "₹ crore",
+      "As of unknown",
+      "No citation",
+      "",
+      "Missing",
+      "",
+      "",
+      "Critical"
+    ],
+    [
+      "ExposureUsed",
+      "Exposure used",
+      null,
+      "₹ crore",
+      "As of unknown",
+      "No citation",
+      "",
+      "Missing",
+      "",
+      "",
+      "Critical"
+    ]
+  ],
+  "candidates": {
+    "risk": [
+      {
+        "value": "Government budget cycles and tender timing can make revenue difficult to forecast.",
+        "doc": "D1",
+        "page": 27,
+        "source": "Prospectus.pdf · PDF p. 27",
+        "excerpt": "22 Internal Risk Factors 1. Our business is cyclical in nature on account of it being geopolitically driven and subject to government budget cycles. Further, tender-based procurement cycle results in poor revenue visibility, which may have an adverse impact on our business, financial stability, results of operations, investor confidence, and the ability to secure financing for growth or",
+        "score": null,
+        "method": "Curated filing summary",
+        "status": "Pending"
+      }
+    ],
+    "profile": [
+      {
+        "value": "Tonbo Imaging India operates in the defence electronics industry and depends on government procurement cycles.",
+        "doc": "D1",
+        "page": 27,
+        "source": "Prospectus.pdf · PDF p. 27",
+        "excerpt": "22 Internal Risk Factors 1. Our business is cyclical in nature on account of it being geopolitically driven and subject to government budget cycles. Further, tender-based procurement cycle results in poor revenue visibility, which may have an adverse impact on our business, financial stability, results of operations, investor confidence, and the ability to secure financing for growth or innovation. Our Company operates in the defence electronics sector, which is exposed to the complexities of government p",
+        "score": null,
+        "method": "Curated filing summary",
+        "status": "Pending"
+      }
+    ],
+    "offered": [
+      {
+        "value": 12174046,
+        "doc": "D1",
+        "page": 139,
+        "source": "Prospectus.pdf · PDF p. 139",
+        "excerpt": "Offer for Sale of up to 12,174,046 Equity Shares",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      },
+      {
+        "value": 12174046,
+        "doc": "D3",
+        "page": 6,
+        "source": "Financial summary.pdf · PDF p. 6",
+        "excerpt": "Offer for Sale of up to 12,174,046 Equity Shares",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      },
+      {
+        "value": 12174046,
+        "doc": "D5",
+        "page": 1,
+        "source": "Post-anchor terms.pdf · PDF p. 1",
+        "excerpt": "Offer for Sale of up to 12,174,046 Equity Shares",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "objects": [
+      {
+        "value": "The listing is an offer for sale. Selling shareholders receive the proceeds.",
+        "doc": "D1",
+        "page": 139,
+        "source": "Prospectus.pdf · PDF p. 139",
+        "excerpt": "134 OBJECTS OF THE OFFER The objects of the Offer are to achieve the benefits of listing the Equity Shares of face value of ₹2 each on the Stock Exchanges and for the Offer for Sale of up to 12,174,046 Equity Shares of face value of ₹2 each aggregating to ₹[●] … by the Selling Shareholders Our Company will not receive any proceeds from the Offer (the “Offer Proceeds”) and the Offer Proceeds will be received by the Selling Shareholders, in propor",
+        "score": null,
+        "method": "Curated filing summary",
+        "status": "Pending"
+      }
+    ],
+    "shares": [
+      {
+        "value": 57282100,
+        "doc": "D2",
+        "page": 1,
+        "source": "Price band.pdf · PDF p. 1",
+        "excerpt": "Post-Offer market capitalization of the Company 57,282,100",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "lot": [
+      {
+        "value": 21,
+        "doc": "D2",
+        "page": 1,
+        "source": "Price band.pdf · PDF p. 1",
+        "excerpt": "BIDS CAN BE MADE FOR A MINIMUM OF 21 EQUITY SHARES",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      },
+      {
+        "value": 21,
+        "doc": "D5",
+        "page": 1,
+        "source": "Post-anchor terms.pdf · PDF p. 1",
+        "excerpt": "Lot size 21 Equity shares",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "opens": [
+      {
+        "value": "THURSDAY, OCTOBER 15, 2026",
+        "doc": "D2",
+        "page": 1,
+        "source": "Price band.pdf · PDF p. 1",
+        "excerpt": "BID/OFFER OPENS ON : THURSDAY, OCTOBER 15, 2026",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "closes": [
+      {
+        "value": "MONDAY, OCTOBER 19, 2026",
+        "doc": "D2",
+        "page": 1,
+        "source": "Price band.pdf · PDF p. 1",
+        "excerpt": "BID/OFFER CLOSES ON : MONDAY, OCTOBER 19, 2026",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "peer": [
+      {
+        "value": 81.62,
+        "doc": "D2",
+        "page": 1,
+        "source": "Price band.pdf · PDF p. 1",
+        "excerpt": "AVERAGE INDUSTRY PEER GROUP P/E RATIO OF 81.62 TIMES",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "floor": [
+      {
+        "value": 665,
+        "doc": "D2",
+        "page": 1,
+        "source": "Price band.pdf · PDF p. 1",
+        "excerpt": "PRICE BAND: `665.00 TO `700.00",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      },
+      {
+        "value": 665,
+        "doc": "D5",
+        "page": 1,
+        "source": "Post-anchor terms.pdf · PDF p. 1",
+        "excerpt": "Price Range Rs. 665 to Rs. 700",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "price": [
+      {
+        "value": 700,
+        "doc": "D2",
+        "page": 1,
+        "source": "Price band.pdf · PDF p. 1",
+        "excerpt": "PRICE BAND: `665.00 TO `700.00",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      },
+      {
+        "value": 700,
+        "doc": "D5",
+        "page": 1,
+        "source": "Post-anchor terms.pdf · PDF p. 1",
+        "excerpt": "Price Range Rs. 665 to Rs. 700",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "strength": [
+      {
+        "value": "The issuer identifies its in-house research and asset-light business model as strengths.",
+        "doc": "D3",
+        "page": 5,
+        "source": "Financial summary.pdf · PDF p. 5",
+        "excerpt": "5 2. Driving innovation in defence electronics through in-house R&D with an asset light business model. 3. Among the few defence electronics OEMs with a wide acceptability across the globe. 4. Diversified defence product portfolio with deployability across all domains.",
+        "score": null,
+        "method": "Curated filing summary",
+        "status": "Pending"
+      }
+    ],
+    "year3": [
+      {
+        "value": 2026,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "for the Fiscal 2026 / for the Fiscal 2025 / for the Fiscal 2024",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "year2": [
+      {
+        "value": 2025,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "for the Fiscal 2026 / for the Fiscal 2025 / for the Fiscal 2024",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "year1": [
+      {
+        "value": 2024,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "for the Fiscal 2026 / for the Fiscal 2025 / for the Fiscal 2024",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "rev3": [
+      {
+        "value": 3626.48,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Revenue from operations 360.08 3,626.48 4,690.80 4,281.89",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "rev2": [
+      {
+        "value": 4690.8,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Revenue from operations 360.08 3,626.48 4,690.80 4,281.89",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "rev1": [
+      {
+        "value": 4281.89,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Revenue from operations 360.08 3,626.48 4,690.80 4,281.89",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "pat3": [
+      {
+        "value": 508.8,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Restated profit for the year (177.37) 508.80 727.57 685.43",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "pat2": [
+      {
+        "value": 727.57,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Restated profit for the year (177.37) 508.80 727.57 685.43",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "pat1": [
+      {
+        "value": 685.43,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Restated profit for the year (177.37) 508.80 727.57 685.43",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "eps3": [
+      {
+        "value": 9.19,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Basic(in ₹) (1) (3.20) 9.19 13.38 62.61",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "eps2": [
+      {
+        "value": 13.38,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Basic(in ₹) (1) (3.20) 9.19 13.38 62.61",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "eps1": [
+      {
+        "value": 62.61,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Basic(in ₹) (1) (3.20) 9.19 13.38 62.61",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "dil3": [
+      {
+        "value": 8.88,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Diluted(in ₹)(2) (3.20) 8.88 12.70 13.63",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "dil2": [
+      {
+        "value": 12.7,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Diluted(in ₹)(2) (3.20) 8.88 12.70 13.63",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "dil1": [
+      {
+        "value": 13.63,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Diluted(in ₹)(2) (3.20) 8.88 12.70 13.63",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "equity3": [
+      {
+        "value": 5531.59,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Net Worth(3) 5,385.37 5,531.59 4,901.38 2,301.30",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "equity2": [
+      {
+        "value": 4901.38,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Net Worth(3) 5,385.37 5,531.59 4,901.38 2,301.30",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "equity1": [
+      {
+        "value": 2301.3,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Net Worth(3) 5,385.37 5,531.59 4,901.38 2,301.30",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "nav3": [
+      {
+        "value": 96.57,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Net Asset Value Per Equity Share(4) 94.01 96.57 85.57 45.77",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "nav2": [
+      {
+        "value": 85.57,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Net Asset Value Per Equity Share(4) 94.01 96.57 85.57 45.77",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "nav1": [
+      {
+        "value": 45.77,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Net Asset Value Per Equity Share(4) 94.01 96.57 85.57 45.77",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "debt3": [
+      {
+        "value": 1160.64,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Total borrowings(5) 1,297.16 1,160.64 781.35 810.86",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "debt2": [
+      {
+        "value": 781.35,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Total borrowings(5) 1,297.16 1,160.64 781.35 810.86",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "debt1": [
+      {
+        "value": 810.86,
+        "doc": "D3",
+        "page": 7,
+        "source": "Financial summary.pdf · PDF p. 7",
+        "excerpt": "Total borrowings(5) 1,297.16 1,160.64 781.35 810.86",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "ebitda3": [
+      {
+        "value": 1046.18,
+        "doc": "D3",
+        "page": 8,
+        "source": "Financial summary.pdf · PDF p. 8",
+        "excerpt": "EBITDA(5) ₹ million (130.37) 1,046.18 1,390.64 1,123.24",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "ebitda2": [
+      {
+        "value": 1390.64,
+        "doc": "D3",
+        "page": 8,
+        "source": "Financial summary.pdf · PDF p. 8",
+        "excerpt": "EBITDA(5) ₹ million (130.37) 1,046.18 1,390.64 1,123.24",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "ebitda1": [
+      {
+        "value": 1123.24,
+        "doc": "D3",
+        "page": 8,
+        "source": "Financial summary.pdf · PDF p. 8",
+        "excerpt": "EBITDA(5) ₹ million (130.37) 1,046.18 1,390.64 1,123.24",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "roe3": [
+      {
+        "value": 9.75,
+        "doc": "D3",
+        "page": 8,
+        "source": "Financial summary.pdf · PDF p. 8",
+        "excerpt": "ROE %(10) % (3.25%)* 9.75 20.20 52.72",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "roe2": [
+      {
+        "value": 20.2,
+        "doc": "D3",
+        "page": 8,
+        "source": "Financial summary.pdf · PDF p. 8",
+        "excerpt": "ROE %(10) % (3.25%)* 9.75 20.20 52.72",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "roe1": [
+      {
+        "value": 52.72,
+        "doc": "D3",
+        "page": 8,
+        "source": "Financial summary.pdf · PDF p. 8",
+        "excerpt": "ROE %(10) % (3.25%)* 9.75 20.20 52.72",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "roce3": [
+      {
+        "value": 14.54,
+        "doc": "D3",
+        "page": 8,
+        "source": "Financial summary.pdf · PDF p. 8",
+        "excerpt": "ROCE %(9) % (4.31%)* 14.54 27.41 67.76",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "roce2": [
+      {
+        "value": 27.41,
+        "doc": "D3",
+        "page": 8,
+        "source": "Financial summary.pdf · PDF p. 8",
+        "excerpt": "ROCE %(9) % (4.31%)* 14.54 27.41 67.76",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "roce1": [
+      {
+        "value": 67.76,
+        "doc": "D3",
+        "page": 8,
+        "source": "Financial summary.pdf · PDF p. 8",
+        "excerpt": "ROCE %(9) % (4.31%)* 14.54 27.41 67.76",
+        "score": 78,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "anchor": [
+      {
+        "value": 3648013,
+        "doc": "D4",
+        "page": 1,
+        "source": "Anchor letter.pdf · PDF p. 1",
+        "excerpt": "allocation of 36,48,013 Equity Shares in aggregate, to Anchor Investors at the Anchor Investor Allocation Price of ₹700.00",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "ap": [
+      {
+        "value": 700,
+        "doc": "D4",
+        "page": 1,
+        "source": "Anchor letter.pdf · PDF p. 1",
+        "excerpt": "allocation of 36,48,013 Equity Shares in aggregate, to Anchor Investors at the Anchor Investor Allocation Price of ₹700.00",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "issuer": [
+      {
+        "value": "Tonbo Imaging India Limited",
+        "doc": "D5",
+        "page": 1,
+        "source": "Post-anchor terms.pdf · PDF p. 1",
+        "excerpt": "Company Name Tonbo Imaging India Limited Issue size",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "board": [
+      {
+        "value": "Mainboard",
+        "doc": "D5",
+        "page": 1,
+        "source": "Post-anchor terms.pdf · PDF p. 1",
+        "excerpt": "(Mainboard) IPO",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ],
+    "face": [
+      {
+        "value": 2,
+        "doc": "D5",
+        "page": 1,
+        "source": "Post-anchor terms.pdf · PDF p. 1",
+        "excerpt": "Face Value Rs. 2 per Equity Share",
+        "score": 85,
+        "method": "Pattern match",
+        "status": "Pending"
+      }
+    ]
+  },
+  "documents": [
+    {
+      "id": "D1",
+      "name": "Prospectus.pdf",
+      "type": "RHP",
+      "owner": "NSE archive",
+      "date": "2026-10-10",
+      "access": "Public",
+      "sha": "85e1fde8bb467bb48ef2ef63f771bee0992ab0f916e91a63c911a036ec6533bf",
+      "sample": true,
+      "opened": "2026-12-05T07:11:30.464Z",
+      "pageCount": 554
+    },
+    {
+      "id": "D2",
+      "name": "Price band.pdf",
+      "type": "Official filing",
+      "owner": "Lead manager",
+      "date": "October 2026",
+      "access": "Public",
+      "sha": "947211830c22f409884f24df2a43d88bb504f5d64861b4ae96fc3111a3a7ac7a",
+      "sample": true,
+      "opened": "2026-12-05T07:11:30.547Z",
+      "pageCount": 6
+    },
+    {
+      "id": "D3",
+      "name": "Financial summary.pdf",
+      "type": "Official filing",
+      "owner": "SEBI archive",
+      "date": "October 2026",
+      "access": "Public",
+      "sha": "0f3b07fa9605120511e203e3a718d9cccb1b3a3441b554c1b0ccd15bd957fafd",
+      "sample": true,
+      "opened": "2026-12-05T07:11:30.552Z",
+      "pageCount": 13
+    },
+    {
+      "id": "D4",
+      "name": "Anchor letter.pdf",
+      "type": "Anchor filing",
+      "owner": "NSE archive",
+      "date": "2026-10-14",
+      "access": "Public",
+      "sha": "ff254e0d59e395055f6c7452934770ed99361447e5c5dad5409d63554f7e2142",
+      "sample": true,
+      "opened": "2026-12-05T07:11:30.559Z",
+      "pageCount": 7
+    },
+    {
+      "id": "D5",
+      "name": "Post-anchor terms.pdf",
+      "type": "Official filing",
+      "owner": "NSE archive",
+      "date": "October 2026",
+      "access": "Public",
+      "sha": "57ce4638d8d3215b914e927f715c849280063d582df6fdff5040150c85af1c87",
+      "sample": true,
+      "opened": "2026-12-05T07:11:30.560Z",
+      "pageCount": 3
+    }
+  ],
+  "metrics": [
+    {
+      "id": "cap",
+      "label": "Market capitalisation",
+      "unit": "₹ crore",
+      "keys": [
+        "price",
+        "shares"
+      ],
+      "formula": "A*B/10000000",
+      "result": 4009.747,
+      "period": "Offer",
+      "error": "",
+      "source": "Price band.pdf · PDF p. 1"
+    },
+    {
+      "id": "size",
+      "label": "Offer at upper price",
+      "unit": "₹ crore",
+      "keys": [
+        "price",
+        "offered"
+      ],
+      "formula": "A*B/10000000",
+      "result": 852.18322,
+      "period": "Offer",
+      "error": "",
+      "source": "Price band.pdf · PDF p. 1 / Prospectus.pdf · PDF p. 139"
+    },
+    {
+      "id": "lotcost",
+      "label": "One lot at upper price",
+      "unit": "₹",
+      "keys": [
+        "price",
+        "lot"
+      ],
+      "formula": "A*B/1",
+      "result": 14700,
+      "period": "Offer",
+      "error": "",
+      "source": "Price band.pdf · PDF p. 1"
+    },
+    {
+      "id": "allocation",
+      "label": "Anchor value",
+      "unit": "₹ crore",
+      "keys": [
+        "anchor",
+        "ap"
+      ],
+      "formula": "A*B/10000000",
+      "result": 255.36091,
+      "period": "Offer",
+      "error": "",
+      "source": "Anchor letter.pdf · PDF p. 1"
+    },
+    {
+      "id": "holding",
+      "label": "Projected bank holding",
+      "unit": "%",
+      "keys": [
+        "held",
+        "shares"
+      ],
+      "formula": "A/B*100",
+      "result": null,
+      "period": "Offer",
+      "error": "Missing or disputed input",
+      "source": "No citation / Price band.pdf · PDF p. 1"
+    },
+    {
+      "id": "pe",
+      "label": "P/E using diluted EPS",
+      "unit": "×",
+      "keys": [
+        "price",
+        "dil3"
+      ],
+      "formula": "A/B",
+      "result": 78.82882882882882,
+      "period": "Offer",
+      "error": "",
+      "source": "Price band.pdf · PDF p. 1 / Financial summary.pdf · PDF p. 7"
+    },
+    {
+      "id": "basic",
+      "label": "P/E using basic EPS",
+      "unit": "×",
+      "keys": [
+        "price",
+        "eps3"
+      ],
+      "formula": "A/B",
+      "result": 76.16974972796518,
+      "period": "Offer",
+      "error": "",
+      "source": "Price band.pdf · PDF p. 1 / Financial summary.pdf · PDF p. 7"
+    },
+    {
+      "id": "pb",
+      "label": "Price / NAV",
+      "unit": "×",
+      "keys": [
+        "price",
+        "nav3"
+      ],
+      "formula": "A/B",
+      "result": 7.248627938283112,
+      "period": "Offer",
+      "error": "",
+      "source": "Price band.pdf · PDF p. 1 / Financial summary.pdf · PDF p. 7"
+    },
+    {
+      "id": "anchorPct",
+      "label": "Anchor share of offer",
+      "unit": "%",
+      "keys": [
+        "anchor",
+        "offered"
+      ],
+      "formula": "A/B*100",
+      "result": 29.965493805428366,
+      "period": "Offer",
+      "error": "",
+      "source": "Anchor letter.pdf · PDF p. 1 / Prospectus.pdf · PDF p. 139"
+    },
+    {
+      "id": "margin1",
+      "label": "Net margin FY 2024",
+      "unit": "%",
+      "keys": [
+        "pat1",
+        "rev1"
+      ],
+      "formula": "A/B*100",
+      "result": 16.007650827088035,
+      "period": "FY 2024",
+      "error": "",
+      "source": "Financial summary.pdf · PDF p. 7"
+    },
+    {
+      "id": "em1",
+      "label": "EBITDA margin FY 2024",
+      "unit": "%",
+      "keys": [
+        "ebitda1",
+        "rev1"
+      ],
+      "formula": "A/B*100",
+      "result": 26.232341325909818,
+      "period": "FY 2024",
+      "error": "",
+      "source": "Financial summary.pdf · PDF p. 8 / Financial summary.pdf · PDF p. 7"
+    },
+    {
+      "id": "leverage1",
+      "label": "Borrowings / net worth FY 2024",
+      "unit": "×",
+      "keys": [
+        "debt1",
+        "equity1"
+      ],
+      "formula": "A/B",
+      "result": 0.35234867248946244,
+      "period": "FY 2024",
+      "error": "",
+      "source": "Financial summary.pdf · PDF p. 7"
+    },
+    {
+      "id": "margin2",
+      "label": "Net margin FY 2025",
+      "unit": "%",
+      "keys": [
+        "pat2",
+        "rev2"
+      ],
+      "formula": "A/B*100",
+      "result": 15.510573889315255,
+      "period": "FY 2025",
+      "error": "",
+      "source": "Financial summary.pdf · PDF p. 7"
+    },
+    {
+      "id": "em2",
+      "label": "EBITDA margin FY 2025",
+      "unit": "%",
+      "keys": [
+        "ebitda2",
+        "rev2"
+      ],
+      "formula": "A/B*100",
+      "result": 29.646115801142663,
+      "period": "FY 2025",
+      "error": "",
+      "source": "Financial summary.pdf · PDF p. 8 / Financial summary.pdf · PDF p. 7"
+    },
+    {
+      "id": "leverage2",
+      "label": "Borrowings / net worth FY 2025",
+      "unit": "×",
+      "keys": [
+        "debt2",
+        "equity2"
+      ],
+      "formula": "A/B",
+      "result": 0.15941428740477173,
+      "period": "FY 2025",
+      "error": "",
+      "source": "Financial summary.pdf · PDF p. 7"
+    },
+    {
+      "id": "growth2",
+      "label": "Revenue growth FY 2025",
+      "unit": "%",
+      "keys": [
+        "rev2",
+        "rev1"
+      ],
+      "formula": "(A/B-1)*100",
+      "result": 9.549754897953932,
+      "period": "FY 2025",
+      "error": "",
+      "source": "Financial summary.pdf · PDF p. 7"
+    },
+    {
+      "id": "return2",
+      "label": "Return on average net worth FY 2025",
+      "unit": "%",
+      "keys": [
+        "pat2",
+        "equity2",
+        "equity1"
+      ],
+      "formula": "A/((B+C)/2)*100",
+      "result": 20.202757862351238,
+      "period": "FY 2025",
+      "error": "",
+      "source": "Financial summary.pdf · PDF p. 7"
+    },
+    {
+      "id": "margin3",
+      "label": "Net margin FY 2026",
+      "unit": "%",
+      "keys": [
+        "pat3",
+        "rev3"
+      ],
+      "formula": "A/B*100",
+      "result": 14.03013390395094,
+      "period": "FY 2026",
+      "error": "",
+      "source": "Financial summary.pdf · PDF p. 7"
+    },
+    {
+      "id": "em3",
+      "label": "EBITDA margin FY 2026",
+      "unit": "%",
+      "keys": [
+        "ebitda3",
+        "rev3"
+      ],
+      "formula": "A/B*100",
+      "result": 28.848359842050698,
+      "period": "FY 2026",
+      "error": "",
+      "source": "Financial summary.pdf · PDF p. 8 / Financial summary.pdf · PDF p. 7"
+    },
+    {
+      "id": "leverage3",
+      "label": "Borrowings / net worth FY 2026",
+      "unit": "×",
+      "keys": [
+        "debt3",
+        "equity3"
+      ],
+      "formula": "A/B",
+      "result": 0.2098203229089647,
+      "period": "FY 2026",
+      "error": "",
+      "source": "Financial summary.pdf · PDF p. 7"
+    },
+    {
+      "id": "growth3",
+      "label": "Revenue growth FY 2026",
+      "unit": "%",
+      "keys": [
+        "rev3",
+        "rev2"
+      ],
+      "formula": "(A/B-1)*100",
+      "result": -22.68951991131577,
+      "period": "FY 2026",
+      "error": "",
+      "source": "Financial summary.pdf · PDF p. 7"
+    },
+    {
+      "id": "return3",
+      "label": "Return on average net worth FY 2026",
+      "unit": "%",
+      "keys": [
+        "pat3",
+        "equity3",
+        "equity2"
+      ],
+      "formula": "A/((B+C)/2)*100",
+      "result": 9.753694297980346,
+      "period": "FY 2026",
+      "error": "",
+      "source": "Financial summary.pdf · PDF p. 7"
+    },
+    {
+      "id": "Issuer",
+      "label": "Issuer headroom",
+      "unit": "₹ crore",
+      "keys": [
+        "IssuerLimit",
+        "IssuerUsed",
+        "proposal"
+      ],
+      "formula": "A-B-C",
+      "result": null,
+      "period": "Undated",
+      "error": "Missing or disputed input",
+      "source": "No citation"
+    },
+    {
+      "id": "Instrument",
+      "label": "Instrument headroom",
+      "unit": "₹ crore",
+      "keys": [
+        "InstrumentLimit",
+        "InstrumentUsed",
+        "proposal"
+      ],
+      "formula": "A-B-C",
+      "result": null,
+      "period": "Undated",
+      "error": "Missing or disputed input",
+      "source": "No citation"
+    },
+    {
+      "id": "Annual",
+      "label": "Annual headroom",
+      "unit": "₹ crore",
+      "keys": [
+        "AnnualLimit",
+        "AnnualUsed",
+        "proposal"
+      ],
+      "formula": "A-B-C",
+      "result": null,
+      "period": "Undated",
+      "error": "Missing or disputed input",
+      "source": "No citation"
+    },
+    {
+      "id": "Exposure",
+      "label": "Exposure headroom",
+      "unit": "₹ crore",
+      "keys": [
+        "ExposureLimit",
+        "ExposureUsed",
+        "proposal"
+      ],
+      "formula": "A-B-C",
+      "result": null,
+      "period": "Undated",
+      "error": "Missing or disputed input",
+      "source": "No citation"
+    },
+    {
+      "id": "top1",
+      "label": "Top 1 anchor allocation rows",
+      "unit": "%",
+      "keys": [
+        "anchor"
+      ],
+      "formula": "Sum of largest 1 rows / allocated shares × 100",
+      "result": 6.844547977213897,
+      "period": "Allocation",
+      "source": "Allocation rows and Anchor letter.pdf · PDF p. 1",
+      "error": ""
+    },
+    {
+      "id": "top5",
+      "label": "Top 5 anchor allocation rows",
+      "unit": "%",
+      "keys": [
+        "anchor"
+      ],
+      "formula": "Sum of largest 5 rows / allocated shares × 100",
+      "result": 31.68582458450669,
+      "period": "Allocation",
+      "source": "Allocation rows and Anchor letter.pdf · PDF p. 1",
+      "error": ""
+    }
+  ],
+  "checks": [
+    {
+      "rule": "Rating and outlook",
+      "threshold": "BBB- or higher, Stable",
+      "actual": "Unavailable",
+      "clause": "",
+      "status": "Manual review",
+      "preview": "Unavailable",
+      "reason": "policy version, clause, verified inputs",
+      "notes": ""
+    },
+    {
+      "rule": "Market capitalisation",
+      "threshold": "≥ ₹2000 crore",
+      "actual": "4,009.747",
+      "clause": "",
+      "status": "Manual review",
+      "preview": "Pass",
+      "reason": "policy version, clause, verified inputs",
+      "notes": ""
+    },
+    {
+      "rule": "Three profitable years",
+      "threshold": "Each PAT > ₹0 million",
+      "actual": "685.43 / 727.57 / 508.8",
+      "clause": "",
+      "status": "Manual review",
+      "preview": "Pass",
+      "reason": "policy version, clause, verified inputs",
+      "notes": ""
+    },
+    {
+      "rule": "Free float",
+      "threshold": "≥ 10%",
+      "actual": "Unavailable",
+      "clause": "",
+      "status": "Manual review",
+      "preview": "Unavailable",
+      "reason": "policy version, clause, verified inputs",
+      "notes": ""
+    },
+    {
+      "rule": "Bank holding",
+      "threshold": "< 1%",
+      "actual": "Unavailable",
+      "clause": "",
+      "status": "Manual review",
+      "preview": "Unavailable",
+      "reason": "policy version, clause, verified inputs",
+      "notes": ""
+    },
+    {
+      "rule": "Group concentration",
+      "threshold": "Boundary pending ₹50 crore",
+      "actual": "Unavailable",
+      "clause": "",
+      "status": "Manual review",
+      "preview": "Unavailable",
+      "reason": "policy version, clause, verified inputs, confirm boundary",
+      "notes": ""
+    },
+    {
+      "rule": "Stop-loss",
+      "threshold": "Flag a fall ≥ 5%",
+      "actual": "Unavailable → Unavailable",
+      "clause": "",
+      "status": "Conditional",
+      "preview": "Unavailable",
+      "reason": "policy version, clause, verified inputs, timestamped price snapshot",
+      "notes": ""
+    },
+    {
+      "rule": "Issuer headroom",
+      "threshold": "≥ ₹0 crore after proposal",
+      "actual": "Unavailable",
+      "clause": "",
+      "status": "Manual review",
+      "preview": "Unavailable",
+      "reason": "policy version, clause, verified inputs, exposure date",
+      "notes": ""
+    },
+    {
+      "rule": "Instrument headroom",
+      "threshold": "≥ ₹0 crore after proposal",
+      "actual": "Unavailable",
+      "clause": "",
+      "status": "Manual review",
+      "preview": "Unavailable",
+      "reason": "policy version, clause, verified inputs, exposure date",
+      "notes": ""
+    },
+    {
+      "rule": "Annual headroom",
+      "threshold": "≥ ₹0 crore after proposal",
+      "actual": "Unavailable",
+      "clause": "",
+      "status": "Manual review",
+      "preview": "Unavailable",
+      "reason": "policy version, clause, verified inputs, exposure date",
+      "notes": ""
+    },
+    {
+      "rule": "Exposure headroom",
+      "threshold": "≥ ₹0 crore after proposal",
+      "actual": "Unavailable",
+      "clause": "",
+      "status": "Manual review",
+      "preview": "Unavailable",
+      "reason": "policy version, clause, verified inputs, exposure date",
+      "notes": ""
+    }
+  ],
+  "exceptions": [
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Issuer",
+      "action": "Check Post-anchor terms.pdf · PDF p. 1 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Listing segment",
+      "action": "Check Post-anchor terms.pdf · PDF p. 1 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Floor price",
+      "action": "Check Price band.pdf · PDF p. 1 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Upper price",
+      "action": "Check Price band.pdf · PDF p. 1 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Post-offer shares",
+      "action": "Check Price band.pdf · PDF p. 1 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Shares offered",
+      "action": "Check Prospectus.pdf · PDF p. 139 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Bid lot",
+      "action": "Check Price band.pdf · PDF p. 1 and confirm or correct the value."
+    },
+    {
+      "severity": "Other",
+      "type": "Unverified",
+      "item": "Face value",
+      "action": "Check Post-anchor terms.pdf · PDF p. 1 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Bidding opens",
+      "action": "Check Price band.pdf · PDF p. 1 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Bidding closes",
+      "action": "Check Price band.pdf · PDF p. 1 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Offer structure and proceeds",
+      "action": "Check Prospectus.pdf · PDF p. 139 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Company and industry",
+      "action": "Check Prospectus.pdf · PDF p. 27 and confirm or correct the value."
+    },
+    {
+      "severity": "Other",
+      "type": "Unverified",
+      "item": "Strengths",
+      "action": "Check Financial summary.pdf · PDF p. 5 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Risk disclosure",
+      "action": "Check Prospectus.pdf · PDF p. 27 and confirm or correct the value."
+    },
+    {
+      "severity": "Other",
+      "type": "Unverified",
+      "item": "Peer average P/E",
+      "action": "Check Price band.pdf · PDF p. 1 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Fiscal year · year 1",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Revenue · year 1",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Restated profit · year 1",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "EBITDA · year 1",
+      "action": "Check Financial summary.pdf · PDF p. 8 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Net worth · year 1",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Borrowings · year 1",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Basic EPS · year 1",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Diluted EPS · year 1",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "NAV · year 1",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Other",
+      "type": "Low confidence",
+      "item": "Reported ROE · year 1",
+      "action": "Check Financial summary.pdf · PDF p. 8 and confirm or correct the value."
+    },
+    {
+      "severity": "Other",
+      "type": "Low confidence",
+      "item": "Reported ROCE · year 1",
+      "action": "Check Financial summary.pdf · PDF p. 8 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Fiscal year · year 2",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Revenue · year 2",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Restated profit · year 2",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "EBITDA · year 2",
+      "action": "Check Financial summary.pdf · PDF p. 8 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Net worth · year 2",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Borrowings · year 2",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Basic EPS · year 2",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Diluted EPS · year 2",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "NAV · year 2",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Other",
+      "type": "Low confidence",
+      "item": "Reported ROE · year 2",
+      "action": "Check Financial summary.pdf · PDF p. 8 and confirm or correct the value."
+    },
+    {
+      "severity": "Other",
+      "type": "Low confidence",
+      "item": "Reported ROCE · year 2",
+      "action": "Check Financial summary.pdf · PDF p. 8 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Fiscal year · year 3",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Revenue · year 3",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Restated profit · year 3",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "EBITDA · year 3",
+      "action": "Check Financial summary.pdf · PDF p. 8 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Net worth · year 3",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Borrowings · year 3",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Basic EPS · year 3",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "Diluted EPS · year 3",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Low confidence",
+      "item": "NAV · year 3",
+      "action": "Check Financial summary.pdf · PDF p. 7 and confirm or correct the value."
+    },
+    {
+      "severity": "Other",
+      "type": "Low confidence",
+      "item": "Reported ROE · year 3",
+      "action": "Check Financial summary.pdf · PDF p. 8 and confirm or correct the value."
+    },
+    {
+      "severity": "Other",
+      "type": "Low confidence",
+      "item": "Reported ROCE · year 3",
+      "action": "Check Financial summary.pdf · PDF p. 8 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Anchor allocation",
+      "action": "Check Anchor letter.pdf · PDF p. 1 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Unverified",
+      "item": "Allocation price",
+      "action": "Check Anchor letter.pdf · PDF p. 1 and confirm or correct the value."
+    },
+    {
+      "severity": "Critical",
+      "type": "Missing",
+      "item": "Long-term rating",
+      "action": "Supply evidence or record why this does not apply."
+    },
+    {
+      "severity": "Critical",
+      "type": "Missing",
+      "item": "Outlook",
+      "action": "Supply evidence or record why this does not apply."
+    },
+    {
+      "severity": "Critical",
+      "type": "Missing",
+      "item": "Free float",
+      "action": "Supply evidence or record why this does not apply."
+    },
+    {
+      "severity": "Critical",
+      "type": "Missing",
+      "item": "Projected total bank shares",
+      "action": "Supply evidence or record why this does not apply."
+    },
+    {
+      "severity": "Critical",
+      "type": "Missing",
+      "item": "Industry or group allotment after proposal",
+      "action": "Supply evidence or record why this does not apply."
+    },
+    {
+      "severity": "Critical",
+      "type": "Missing",
+      "item": "Acquisition price",
+      "action": "Supply evidence or record why this does not apply."
+    },
+    {
+      "severity": "Critical",
+      "type": "Missing",
+      "item": "Market price",
+      "action": "Supply evidence or record why this does not apply."
+    },
+    {
+      "severity": "Critical",
+      "type": "Missing",
+      "item": "Proposed investment",
+      "action": "Supply evidence or record why this does not apply."
+    },
+    {
+      "severity": "Critical",
+      "type": "Missing",
+      "item": "Issuer limit",
+      "action": "Supply evidence or record why this does not apply."
+    },
+    {
+      "severity": "Critical",
+      "type": "Missing",
+      "item": "Issuer used",
+      "action": "Supply evidence or record why this does not apply."
+    },
+    {
+      "severity": "Critical",
+      "type": "Missing",
+      "item": "Instrument limit",
+      "action": "Supply evidence or record why this does not apply."
+    },
+    {
+      "severity": "Critical",
+      "type": "Missing",
+      "item": "Instrument used",
+      "action": "Supply evidence or record why this does not apply."
+    },
+    {
+      "severity": "Critical",
+      "type": "Missing",
+      "item": "Annual limit",
+      "action": "Supply evidence or record why this does not apply."
+    },
+    {
+      "severity": "Critical",
+      "type": "Missing",
+      "item": "Annual used",
+      "action": "Supply evidence or record why this does not apply."
+    },
+    {
+      "severity": "Critical",
+      "type": "Missing",
+      "item": "Exposure limit",
+      "action": "Supply evidence or record why this does not apply."
+    },
+    {
+      "severity": "Critical",
+      "type": "Missing",
+      "item": "Exposure used",
+      "action": "Supply evidence or record why this does not apply."
+    },
+    {
+      "severity": "Other",
+      "type": "Unsupported calculation",
+      "item": "Projected bank holding",
+      "action": "Missing or disputed input"
+    },
+    {
+      "severity": "Other",
+      "type": "Unsupported calculation",
+      "item": "Issuer headroom",
+      "action": "Missing or disputed input"
+    },
+    {
+      "severity": "Other",
+      "type": "Unsupported calculation",
+      "item": "Instrument headroom",
+      "action": "Missing or disputed input"
+    },
+    {
+      "severity": "Other",
+      "type": "Unsupported calculation",
+      "item": "Annual headroom",
+      "action": "Missing or disputed input"
+    },
+    {
+      "severity": "Other",
+      "type": "Unsupported calculation",
+      "item": "Exposure headroom",
+      "action": "Missing or disputed input"
+    },
+    {
+      "severity": "Critical",
+      "type": "Policy uncertainty",
+      "item": "Rating and outlook",
+      "action": "policy version, clause, verified inputs"
+    },
+    {
+      "severity": "Critical",
+      "type": "Policy uncertainty",
+      "item": "Market capitalisation",
+      "action": "policy version, clause, verified inputs"
+    },
+    {
+      "severity": "Critical",
+      "type": "Policy uncertainty",
+      "item": "Three profitable years",
+      "action": "policy version, clause, verified inputs"
+    },
+    {
+      "severity": "Critical",
+      "type": "Policy uncertainty",
+      "item": "Free float",
+      "action": "policy version, clause, verified inputs"
+    },
+    {
+      "severity": "Critical",
+      "type": "Policy uncertainty",
+      "item": "Bank holding",
+      "action": "policy version, clause, verified inputs"
+    },
+    {
+      "severity": "Critical",
+      "type": "Policy uncertainty",
+      "item": "Group concentration",
+      "action": "policy version, clause, verified inputs, confirm boundary"
+    },
+    {
+      "severity": "Critical",
+      "type": "Policy uncertainty",
+      "item": "Stop-loss",
+      "action": "policy version, clause, verified inputs, timestamped price snapshot"
+    },
+    {
+      "severity": "Critical",
+      "type": "Policy uncertainty",
+      "item": "Issuer headroom",
+      "action": "policy version, clause, verified inputs, exposure date"
+    },
+    {
+      "severity": "Critical",
+      "type": "Policy uncertainty",
+      "item": "Instrument headroom",
+      "action": "policy version, clause, verified inputs, exposure date"
+    },
+    {
+      "severity": "Critical",
+      "type": "Policy uncertainty",
+      "item": "Annual headroom",
+      "action": "policy version, clause, verified inputs, exposure date"
+    },
+    {
+      "severity": "Critical",
+      "type": "Policy uncertainty",
+      "item": "Exposure headroom",
+      "action": "policy version, clause, verified inputs, exposure date"
+    },
+    {
+      "severity": "Other",
+      "type": "Human input",
+      "item": "Committee recommendation",
+      "action": "Awaiting analyst wording."
+    }
+  ],
+  "allocations": [
+    {
+      "doc": "D4",
+      "page": 1,
+      "index": 1,
+      "name": "SBI INFRASTRUCTURE FUND",
+      "shares": 249690
+    },
+    {
+      "doc": "D4",
+      "page": 1,
+      "index": 2,
+      "name": "ICICI PRUDENTIAL SMALLCAP FUND",
+      "shares": 249690
+    },
+    {
+      "doc": "D4",
+      "page": 1,
+      "index": 3,
+      "name": "HDFC MUTUAL FUND - HDFC DEFENCE FUND",
+      "shares": 136206
+    },
+    {
+      "doc": "D4",
+      "page": 1,
+      "index": 4,
+      "name": "HDFC MUTUAL FUND-HDFC CONSERVATIVE HYBRID FUND",
+      "shares": 56742
+    },
+    {
+      "doc": "D4",
+      "page": 1,
+      "index": 5,
+      "name": "HDFC MUTUAL FUND - HDFC INNOVATION FUND",
+      "shares": 56742
+    },
+    {
+      "doc": "D4",
+      "page": 1,
+      "index": 6,
+      "name": "KOTAK MAHINDRA TRUSTEE CO LTD A/C KOTAK SERVICES FUND",
+      "shares": 87402
+    },
+    {
+      "doc": "D4",
+      "page": 1,
+      "index": 7,
+      "name": "KOTAK INFRASTRUCTURE & ECONOMIC REFORM FUND",
+      "shares": 81123
+    },
+    {
+      "doc": "D4",
+      "page": 1,
+      "index": 8,
+      "name": "KOTAK MAHINDRA TRUSTEE CO LTD A/C KOTAK MANUFACTURE IN INDIA FUND",
+      "shares": 81123
+    },
+    {
+      "doc": "D4",
+      "page": 1,
+      "index": 9,
+      "name": "NIPPON LIFE INDIA TRUSTEE LTD A/C NIPPON POWER & INFRA FUND",
+      "shares": 124845
+    },
+    {
+      "doc": "D4",
+      "page": 2,
+      "index": 10,
+      "name": "NIPPON LIFE INDIA TRUSTEE LTD A/C NIPPON INDIA VALUE FUND",
+      "shares": 124845
+    },
+    {
+      "doc": "D4",
+      "page": 2,
+      "index": 11,
+      "name": "ARANDA INVESTMENTS PTE. LTD.",
+      "shares": 249690
+    },
+    {
+      "doc": "D4",
+      "page": 2,
+      "index": 12,
+      "name": "GOLDMAN SACHS FUNDS - GOLDMAN SACHS INDIA EQUITY PORTFOLIO",
+      "shares": 249690
+    },
+    {
+      "doc": "D4",
+      "page": 2,
+      "index": 13,
+      "name": "WHITEOAK CAPITAL EQUITY TRUST - WHITEOAK CAPITAL EQUITY FUND II",
+      "shares": 157143
+    },
+    {
+      "doc": "D4",
+      "page": 2,
+      "index": 14,
+      "name": "ASHOKA INDIA EQUITY INVESTMENT TRUST PLC",
+      "shares": 71442
+    },
+    {
+      "doc": "D4",
+      "page": 2,
+      "index": 15,
+      "name": "BLACKROCK GLOBAL FUNDS - INDIA FUND",
+      "shares": 157143
+    },
+    {
+      "doc": "D4",
+      "page": 2,
+      "index": 16,
+      "name": "PUBLIC SECTOR PENSION INVESTMENT BOARD - IIFL ASSET MANAGEMENT LIMITED",
+      "shares": 157143
+    },
+    {
+      "doc": "D4",
+      "page": 2,
+      "index": 17,
+      "name": "ADITYA BIRLA SUN LIFE MUTUAL FUND - ADITYA BIRLA SUN LIFE INFRASTRUCTURE FUND",
+      "shares": 142863
+    },
+    {
+      "doc": "D4",
+      "page": 2,
+      "index": 18,
+      "name": "ADITYA BIRLA SUN LIFE MUTUAL FUND - APEX EQUITY LONG-SHORT FUND",
+      "shares": 3570
+    },
+    {
+      "doc": "D4",
+      "page": 2,
+      "index": 19,
+      "name": "ADITYA BIRLA SUN LIFE MUTUAL FUND - APEX EQUITY EX-TOP 100 LONG-SHORT FUND",
+      "shares": 3570
+    },
+    {
+      "doc": "D4",
+      "page": 2,
+      "index": 20,
+      "name": "ADITYA BIRLA SUN LIFE MUTUAL FUND - APEX HYBRID LONG-SHORT FUND",
+      "shares": 7140
+    },
+    {
+      "doc": "D4",
+      "page": 2,
+      "index": 21,
+      "name": "AXIS MUTUAL FUND TRUSTEE LIMITED A/C AXIS MUTUAL FUND A/C AXIS INDIA MANUFACTURING FUND",
+      "shares": 115248
+    },
+    {
+      "doc": "D4",
+      "page": 2,
+      "index": 22,
+      "name": "AXIS MUTUAL FUND TRUSTEE LIMITED A/C AXIS MUTUAL FUND A/C AXIS INNOVATION FUND",
+      "shares": 26187
+    },
+    {
+      "doc": "D4",
+      "page": 2,
+      "index": 23,
+      "name": "AXIS MUTUAL FUND TRUSTEE LIMITED A/C AXIS MUTUAL FUND A/C AXIS EQUITY SAVINGS FUND",
+      "shares": 15708
+    },
+    {
+      "doc": "D4",
+      "page": 3,
+      "index": 24,
+      "name": "ALTIVA HYBRID LONG-SHORT FUND",
+      "shares": 100002
+    },
+    {
+      "doc": "D4",
+      "page": 3,
+      "index": 25,
+      "name": "ALTIVA EQUITY EX-TOP 100 LONG SHORT FUND",
+      "shares": 57141
+    },
+    {
+      "doc": "D4",
+      "page": 3,
+      "index": 26,
+      "name": "MIRAE ASSET INFRASTRUCTURE FUND",
+      "shares": 85722
+    },
+    {
+      "doc": "D4",
+      "page": 3,
+      "index": 27,
+      "name": "MIRAE ASSET MULTI ASSET ALLOCATION FUND",
+      "shares": 71421
+    },
+    {
+      "doc": "D4",
+      "page": 3,
+      "index": 28,
+      "name": "HELIOS INDIA EMERGING STAR FUND",
+      "shares": 71463
+    },
+    {
+      "doc": "D4",
+      "page": 3,
+      "index": 29,
+      "name": "HELIOS BALANCED ADVANTAGE FUND",
+      "shares": 28560
+    },
+    {
+      "doc": "D4",
+      "page": 3,
+      "index": 30,
+      "name": "HELIOS SMALL CAP FUND",
+      "shares": 57120
+    },
+    {
+      "doc": "D4",
+      "page": 3,
+      "index": 31,
+      "name": "TITANIUM HYBRID LONG-SHORT FUND",
+      "shares": 71463
+    },
+    {
+      "doc": "D4",
+      "page": 3,
+      "index": 32,
+      "name": "CANARA ROBECO MUTUAL FUND A/C CANARA ROBECO VALUE FUND",
+      "shares": 71442
+    },
+    {
+      "doc": "D4",
+      "page": 3,
+      "index": 33,
+      "name": "HDFC LIFE INSURANCE COMPANY LIMITED",
+      "shares": 71484
+    },
+    {
+      "doc": "D4",
+      "page": 3,
+      "index": 34,
+      "name": "AXIS MAX LIFE INSURANCE LIMITED A/C - ULGF00217/04/06GRATBALANC104 - GROUP GRATUITY BALANCED FUND",
+      "shares": 10102
+    },
+    {
+      "doc": "D4",
+      "page": 3,
+      "index": 35,
+      "name": "AXIS MAX LIFE INSURANCE LTD A/C UAIGF - RISING INDIA MANUFACTURING FUND",
+      "shares": 18766
+    },
+    {
+      "doc": "D4",
+      "page": 3,
+      "index": 36,
+      "name": "AXIS MAX LIFE INSURANCE LIMITED A/C - ULIF00625/11/05PENSBALANC104 - PENSION BALANCED FUND",
+      "shares": 3613
+    },
+    {
+      "doc": "D4",
+      "page": 3,
+      "index": 37,
+      "name": "AXIS MAX LIFE INSURANCE LIMITED A/C - ULIF00525/11/05PENSGROWTH104 - PENSION GROWTH FUND",
+      "shares": 14429
+    },
+    {
+      "doc": "D4",
+      "page": 3,
+      "index": 38,
+      "name": "AXIS MAX LIFE INSURANCE LIMITED PENSION PRESERVER FUND(ULIF01815/02/13PENSPRESER10 4)",
+      "shares": 1439
+    },
+    {
+      "doc": "D4",
+      "page": 4,
+      "index": 39,
+      "name": "AXIS MAX LIFE INSURANCE LIMITED A/C - ULIF01425/03/08LIFEDYNOPP104 - DYNAMIC OPPORTUNITIES FUND",
+      "shares": 23093
+    },
+    {
+      "doc": "D4",
+      "page": 4,
+      "index": 40,
+      "name": "KOTAK MAHINDRA LIFE INSURANCE COMPANY LTD.",
+      "shares": 71442
+    },
+    {
+      "doc": "D4",
+      "page": 4,
+      "index": 41,
+      "name": "TATA AIA LIFE INSURANCE COMPANY LIMITED A/C FLEXI GROWTH FD II (ULIF 074 02/05/24 FG2 110)",
+      "shares": 71442
+    },
+    {
+      "doc": "D4",
+      "page": 4,
+      "index": 42,
+      "name": "THE PRUDENTIAL ASSURANCE COMPANY LIMITED",
+      "shares": 71463
+    },
+    {
+      "doc": "D4",
+      "page": 4,
+      "index": 43,
+      "name": "ALLIANZ GLOBAL INVESTORS FUND - ALLIANZ INDIA EQUITY",
+      "shares": 71461
+    }
+  ],
+  "policy": {
+    "version": "",
+    "asof": "",
+    "hours": 24,
+    "rating": "BBB-",
+    "outlook": "Stable",
+    "cap": 2000,
+    "profit": 0,
+    "float": 10,
+    "holding": 1,
+    "group": 50,
+    "operator": "",
+    "stop": 5,
+    "clauses": {},
+    "notes": {},
+    "recommendation": "",
+    "segment": "Mainboard / SME",
+    "title": "Investment committee note"
+  },
+  "events": [
+    {
+      "version": 1,
+      "time": "2026-12-05T07:11:30.547Z",
+      "user": "System",
+      "action": "Registered D1",
+      "before": null,
+      "after": {
+        "name": "Prospectus.pdf",
+        "sha": "85e1fde8bb467bb48ef2ef63f771bee0992ab0f916e91a63c911a036ec6533bf",
+        "type": "RHP"
+      },
+      "reason": "Original retained. Candidates require review."
+    },
+    {
+      "version": 2,
+      "time": "2026-12-05T07:11:30.552Z",
+      "user": "System",
+      "action": "Registered D2",
+      "before": null,
+      "after": {
+        "name": "Price band.pdf",
+        "sha": "947211830c22f409884f24df2a43d88bb504f5d64861b4ae96fc3111a3a7ac7a",
+        "type": "Official filing"
+      },
+      "reason": "Original retained. Candidates require review."
+    },
+    {
+      "version": 3,
+      "time": "2026-12-05T07:11:30.559Z",
+      "user": "System",
+      "action": "Registered D3",
+      "before": null,
+      "after": {
+        "name": "Financial summary.pdf",
+        "sha": "0f3b07fa9605120511e203e3a718d9cccb1b3a3441b554c1b0ccd15bd957fafd",
+        "type": "Official filing"
+      },
+      "reason": "Original retained. Candidates require review."
+    },
+    {
+      "version": 4,
+      "time": "2026-12-05T07:11:30.560Z",
+      "user": "System",
+      "action": "Registered D4",
+      "before": null,
+      "after": {
+        "name": "Anchor letter.pdf",
+        "sha": "ff254e0d59e395055f6c7452934770ed99361447e5c5dad5409d63554f7e2142",
+        "type": "Anchor filing"
+      },
+      "reason": "Original retained. Candidates require review."
+    },
+    {
+      "version": 5,
+      "time": "2026-12-05T07:11:30.560Z",
+      "user": "System",
+      "action": "Registered D5",
+      "before": null,
+      "after": {
+        "name": "Post-anchor terms.pdf",
+        "sha": "57ce4638d8d3215b914e927f715c849280063d582df6fdff5040150c85af1c87",
+        "type": "Official filing"
+      },
+      "reason": "Original retained. Candidates require review."
+    }
+  ],
+  "sections": [
+    [
+      "Executive summary",
+      "Draft for Tonbo Imaging India Limited. At the upper price, calculated market capitalisation is 4,009.747 ₹ crore [Price band.pdf · PDF p. 1]. 68 critical review items remain. The committee retains the decision."
+    ],
+    [
+      "Company and industry",
+      "Tonbo Imaging India Limited  [Post-anchor terms.pdf · PDF p. 1, Pending]. Tonbo Imaging India operates in the defence electronics industry and depends on government procurement cycles.  [Prospectus.pdf · PDF p. 27, Pending]"
+    ],
+    [
+      "Issue details and use of proceeds",
+      "Listing segment — Mainboard  [Post-anchor terms.pdf · PDF p. 1, Pending]\nFloor price — 665 ₹/share [Price band.pdf · PDF p. 1, Pending]\nUpper price — 700 ₹/share [Price band.pdf · PDF p. 1, Pending]\nPost-offer shares — 5,72,82,100 shares [Price band.pdf · PDF p. 1, Pending]\nShares offered — 1,21,74,046 shares [Prospectus.pdf · PDF p. 139, Pending]\nBid lot — 21 shares [Price band.pdf · PDF p. 1, Pending]\nFace value — 2 ₹/share [Post-anchor terms.pdf · PDF p. 1, Pending]\nBidding opens — THURSDAY, OCTOBER 15, 2026  [Price band.pdf · PDF p. 1, Pending]\nBidding closes — MONDAY, OCTOBER 19, 2026  [Price band.pdf · PDF p. 1, Pending]\nOffer structure and proceeds — The listing is an offer for sale. Selling shareholders receive the proceeds.  [Prospectus.pdf · PDF p. 139, Pending]\nCalculated offer amount — 852.1832 ₹ crore [Price band.pdf · PDF p. 1 / Prospectus.pdf · PDF p. 139]. One lot — 14,700 ₹ [Price band.pdf · PDF p. 1]."
+    ],
+    [
+      "Financial analysis",
+      "FY 2024 revenue 4,281.89 ₹ million [Financial summary.pdf · PDF p. 7, Pending], profit 685.43 ₹ million [Financial summary.pdf · PDF p. 7, Pending]. Calculated net margin 16.0077 % [Financial summary.pdf · PDF p. 7]\nFY 2025 revenue 4,690.8 ₹ million [Financial summary.pdf · PDF p. 7, Pending], profit 727.57 ₹ million [Financial summary.pdf · PDF p. 7, Pending]. Calculated net margin 15.5106 % [Financial summary.pdf · PDF p. 7]. Revenue growth 9.5498 % [Financial summary.pdf · PDF p. 7]\nFY 2026 revenue 3,626.48 ₹ million [Financial summary.pdf · PDF p. 7, Pending], profit 508.8 ₹ million [Financial summary.pdf · PDF p. 7, Pending]. Calculated net margin 14.0301 % [Financial summary.pdf · PDF p. 7]. Revenue growth -22.6895 % [Financial summary.pdf · PDF p. 7]"
+    ],
+    [
+      "Strengths",
+      "The issuer identifies its in-house research and asset-light business model as strengths.  [Financial summary.pdf · PDF p. 5, Pending]"
+    ],
+    [
+      "Risks",
+      "Government budget cycles and tender timing can make revenue difficult to forecast.  [Prospectus.pdf · PDF p. 27, Pending]"
+    ],
+    [
+      "Valuation",
+      "Calculated diluted P/E 78.8288 × [Price band.pdf · PDF p. 1 / Financial summary.pdf · PDF p. 7]. Basic P/E 76.1697 × [Price band.pdf · PDF p. 1 / Financial summary.pdf · PDF p. 7]. Price / NAV 7.2486 × [Price band.pdf · PDF p. 1 / Financial summary.pdf · PDF p. 7]. Reported peer average 81.62 × [Price band.pdf · PDF p. 1, Pending]. Confirm comparable periods and earnings definitions."
+    ],
+    [
+      "Anchor participation",
+      "36,48,013 shares [Anchor letter.pdf · PDF p. 1, Pending] at 700 ₹/share [Anchor letter.pdf · PDF p. 1, Pending]. Calculated allocation 255.3609 ₹ crore [Anchor letter.pdf · PDF p. 1]. Largest five allocation rows 31.6858 % [Allocation rows and Anchor letter.pdf · PDF p. 1]. These are filing rows. Funds under common management may have greater combined exposure."
+    ],
+    [
+      "Eligibility, compliance and limits",
+      "Policy version unavailable. The preview uses editable assumptions from the brief. No automatic eligibility conclusion is issued.\nRating and outlook — Manual review. BBB- or higher, Stable. Actual Unavailable. Clause unavailable. policy version, clause, verified inputs \nMarket capitalisation — Manual review. ≥ ₹2000 crore. Actual 4,009.747. Clause unavailable. policy version, clause, verified inputs \nThree profitable years — Manual review. Each PAT > ₹0 million. Actual 685.43 / 727.57 / 508.8. Clause unavailable. policy version, clause, verified inputs \nFree float — Manual review. ≥ 10%. Actual Unavailable. Clause unavailable. policy version, clause, verified inputs \nBank holding — Manual review. < 1%. Actual Unavailable. Clause unavailable. policy version, clause, verified inputs \nGroup concentration — Manual review. Boundary pending ₹50 crore. Actual Unavailable. Clause unavailable. policy version, clause, verified inputs, confirm boundary \nStop-loss — Conditional. Flag a fall ≥ 5%. Actual Unavailable → Unavailable. Clause unavailable. policy version, clause, verified inputs, timestamped price snapshot \nIssuer headroom — Manual review. ≥ ₹0 crore after proposal. Actual Unavailable. Clause unavailable. policy version, clause, verified inputs, exposure date \nInstrument headroom — Manual review. ≥ ₹0 crore after proposal. Actual Unavailable. Clause unavailable. policy version, clause, verified inputs, exposure date \nAnnual headroom — Manual review. ≥ ₹0 crore after proposal. Actual Unavailable. Clause unavailable. policy version, clause, verified inputs, exposure date \nExposure headroom — Manual review. ≥ ₹0 crore after proposal. Actual Unavailable. Clause unavailable. policy version, clause, verified inputs, exposure date "
+    ],
+    [
+      "Reviewer recommendation",
+      "Pending. The analyst supplies the recommendation and the committee records its decision separately."
+    ],
+    [
+      "Sources and review",
+      "D1 Prospectus.pdf (NSE archive, 2026-10-10), retrieved time unavailable\nD2 Price band.pdf (Lead manager, October 2026), retrieved time unavailable\nD3 Financial summary.pdf (SEBI archive, October 2026), retrieved time unavailable\nD4 Anchor letter.pdf (NSE archive, 2026-10-14), retrieved time unavailable\nD5 Post-anchor terms.pdf (NSE archive, October 2026), retrieved time unavailable\nThe note uses a fixed template. Any model text is labelled separately. Pending facts and all dependent calculations require human confirmation. Draft awaiting review."
+    ]
+  ]
+}
