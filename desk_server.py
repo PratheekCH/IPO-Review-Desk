@@ -1,5 +1,5 @@
 """Optional local PDF intake and local model bridge. The demo also opens offline."""
-from http.server import HTTPServer, BaseHTTPRequestHandler
+from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from pathlib import Path
 from urllib.parse import urlsplit,unquote,parse_qs
 from urllib.request import Request, urlopen
@@ -60,8 +60,10 @@ class Handler(BaseHTTPRequestHandler):
                 return self.reply(f.read_bytes(),'application/pdf')
         self.send_error(404)
     def do_POST(self):
-        host='127.0.0.1:'+str(self.server.server_port)
-        if self.headers.get('Host')!=host or self.headers.get('Origin')!='http://'+host:
+        host = self.headers.get('Host', '')
+        origin = self.headers.get('Origin', '')
+
+        if not host or not origin or urlsplit(origin).netloc != host:
             return self.send_error(403)
         try:
             url=urlsplit(self.path)
@@ -81,11 +83,9 @@ class Handler(BaseHTTPRequestHandler):
             self.send_error(404)
         except Exception as e:
             self.reply(dict(error=str(e)),status=400)
-if __name__=='__main__':
-    with HTTPServer(('127.0.0.1',0),Handler) as server:
-        url='http://127.0.0.1:'+str(server.server_port)
-        print('IPO Review Desk',url,'\nLeave this window open. Press Ctrl+C to stop.')
-        threading.Timer(.5,lambda:webbrowser.open(url)).start()
-        try: server.serve_forever()
-        except KeyboardInterrupt: pass
+if __name__ == '__main__':
+    port = int(os.environ.get('PORT', '10000'))
 
+    with ThreadingHTTPServer(('0.0.0.0', port), Handler) as server:
+        print(f'IPO Review Desk running on port {port}')
+        server.serve_forever()
